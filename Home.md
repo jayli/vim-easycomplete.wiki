@@ -6,5 +6,5 @@ Welcome to the vim-easycomplete wiki!
 4. [使用方法](4.-使用方法)
 5. [插件开发](5.-插件开发)
 6. [编辑模式和Cmdline模式](6.-编辑模式和Cmdline-模式)
-7. [高性能和 rust 编译](7. 高性能和 rust 编译)
+7. [高性能和 rust 编译](7.-高性能和-rust-编译)
 7. [更新日志](8.-更新日志)
